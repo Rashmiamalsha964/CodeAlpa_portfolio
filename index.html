@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rashmi Amalsha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">Rashmi Amalsha</h1>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="hero-title">Welcome to My Portfolio</h2>
+    <p class="hero-subtitle">Undergraduate in Physical Science | Passionate About Web Development & Problem Solving</p>
+  </section>
+
+  <!-- About Section -->
+  <!-- About Section -->
+<section id="about" class="section about">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <img src="myphoto.jpg" alt="Rashmi Amalsha" class="about-img" />
+    <p>
+      I am an undergraduate student at the University of Jaffna pursuing a BSc in Physical Science.
+      My subjects include Computer Science, Applied Mathematics, and Pure Mathematics.
+      I love exploring new technologies, building real-world applications, and improving my skills as a developer.
+    </p>
+  </div>
+</section>
+
+
+ 
+ <!-- Skills Section -->
+<section id="skills" class="section skills">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-grid">
+
+    <!-- Card 1 -->
+    <div class="skill-card-modern">
+      <h3>Frontend Development</h3>
+      <div class="icons">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="tech-icon" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="tech-icon" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="tech-icon" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" class="tech-icon" />
+      </div>
+      <p>HTML, CSS, JavaScript, React.js, UI Designing</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="skill-card-modern">
+      <h3>Backend & Tools</h3>
+      <div class="icons">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" class="tech-icon" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" class="tech-icon" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" class="tech-icon" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="tech-icon" />
+      </div>
+      <p>Node.js, MongoDB, SQL, Git, GitHub, VS Code</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="skill-card-modern">
+      <h3>Soft Skills</h3>
+      <div class="icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/3503/3503794.png" class="tech-icon" />
+        <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" class="tech-icon" />
+        <img src="https://cdn-icons-png.flaticon.com/512/4359/4359963.png" class="tech-icon" />
+      </div>
+      <p>Teamwork, Problem Solving, Time Management</p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="skill-card-modern">
+      <h3>Other Skills</h3>
+      <div class="icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968520.png" class="tech-icon" />
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="tech-icon" />
+        <img src="https://cdn-icons-png.flaticon.com/512/888/888853.png" class="tech-icon" />
+      </div>
+      <p>MS Word, Excel, PowerPoint, Agile Scrum, ClickUp</p>
+    </div>
+
+  </div>
+</section>
+
+  
+
+  <!-- Projects Section -->
+  <!-- Projects Section -->
+<section id="projects" class="section projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- Project 1 -->
+    <div class="project-card-modern">
+      <img src="netflix clone.png" alt="Netflix Clone" class="project-img" />
+      <h3>Netflix Clone (HTML & CSS)</h3>
+      <p>
+        A responsive Netflix landing page clone built using HTML and CSS. 
+        Includes hero banner, sign-in section, and modern UI styling similar to Netflix.
+      </p>
+      <a href="https://github.com/Rashmiamalsha964/NETFLICX-CLONE" target="_blank" class="btn">View Repository</a>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card-modern">
+      <img src="LPMS.png" alt="Land Preparation System" class="project-img" />
+      <h3>Land Preparation Management System (MERN)</h3>
+      <p>
+        A web-based MERN system to manage land preparation activities with user roles, 
+        task assignments, farmer management, and progress tracking.
+      </p>
+      <a href="https://github.com/dllochini/lpms-frontend" target="_blank" class="btn">Frontend Repository</a>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact</h2>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Rashmi Amalsha | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
